@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "SCOPE: Structure-Conditioned Predictor"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/CHENZhewei928/SCOPE-KDD27"
+authors:
+  - family-names: Chen
+    given-names: Zhewei
+    affiliation: "Australian National University"
+    orcid: "https://orcid.org/0000-0003-0417-1117"
+  - family-names: Zhu
+    given-names: Hao
+    affiliation: "CSIRO and University of New South Wales"
+    orcid: "https://orcid.org/0000-0002-1885-8051"
+  - family-names: Zehmakan
+    given-names: "Ahad N."
+    affiliation: "Australian National University"
+    orcid: "https://orcid.org/0000-0002-8569-6347"
+preferred-citation:
+  type: conference-paper
+  title: "Learning Graph-Conditioned Predictors in Weight Space"
+  authors:
+    - family-names: Chen
+      given-names: Zhewei
+      affiliation: "Australian National University"
+      orcid: "https://orcid.org/0000-0003-0417-1117"
+    - family-names: Zhu
+      given-names: Hao
+      affiliation: "CSIRO and University of New South Wales"
+      orcid: "https://orcid.org/0000-0002-1885-8051"
+    - family-names: Zehmakan
+      given-names: "Ahad N."
+      affiliation: "Australian National University"
+      orcid: "https://orcid.org/0000-0002-8569-6347"
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1"
+  conference:
+    name: "KDD '27"
+    city: "San Jose"
+    region: "CA"
+    country: "US"
+    date-start: "2027-08-01"
+    date-end: "2027-08-05"
+  publisher:
+    name: "ACM"
+  doi: "10.1145/3862868.3871190"
+  year: 2027

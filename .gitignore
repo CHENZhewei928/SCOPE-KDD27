@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
+data/
+outputs/
+*.npz
+*.pt
+*.pth
+*.log
+*.out
+exp_results
